@@ -1,6 +1,3 @@
-# RavshanSmmBot
-Main.py
-
 import os
 import httpx
 from telegram import (
