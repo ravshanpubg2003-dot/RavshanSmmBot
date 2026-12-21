@@ -88,3 +88,7 @@ async def change_services_page(
     page = int(query.data.split(":")[1])
 
     await show_services_page(query.message, context, page)
+app.add_handler(CallbackQueryHandler(
+    change_services_page,
+    pattern=r"^services_page:"
+))
